@@ -1,0 +1,37 @@
+# ----------------------------------------
+# AXI-Lite Interrupt Controller Synthesis
+# ----------------------------------------
+
+# Read RTL
+read_verilog -sv \
+    rtl/axi_lite_slave_if.sv \
+    rtl/interrupt_ctrl.sv \
+    rtl/axi_irq_top.sv
+
+# Set top module
+hierarchy -top axi_irq_top
+
+# RTL elaboration
+proc
+opt
+fsm
+opt
+memory
+opt
+
+# Technology-independent synthesis
+techmap
+opt
+
+# Combinational mapping
+abc
+
+# Cleanup
+opt_clean
+opt
+
+# Reports
+stat
+
+# Write netlist
+write_verilog synth/netlist/axi_irq_top_netlist.v

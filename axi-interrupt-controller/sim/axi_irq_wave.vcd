@@ -1,0 +1,360 @@
+$date
+	Mon Jan  5 08:14:24 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module axi_irq_tb $end
+$var wire 1 ! ARREADY $end
+$var wire 1 " AWREADY $end
+$var wire 1 # WREADY $end
+$var wire 1 $ irq_out $end
+$var wire 1 % RVALID $end
+$var wire 32 & RDATA [31:0] $end
+$var wire 1 ' BVALID $end
+$var reg 1 ( ACLK $end
+$var reg 32 ) ARADDR [31:0] $end
+$var reg 1 * ARESETn $end
+$var reg 1 + ARVALID $end
+$var reg 32 , AWADDR [31:0] $end
+$var reg 1 - AWVALID $end
+$var reg 1 . BREADY $end
+$var reg 1 / RREADY $end
+$var reg 32 0 WDATA [31:0] $end
+$var reg 1 1 WVALID $end
+$var reg 4 2 irq_in [3:0] $end
+$scope module dut $end
+$var wire 1 ( ACLK $end
+$var wire 32 3 ARADDR [31:0] $end
+$var wire 1 * ARESETn $end
+$var wire 1 ! ARREADY $end
+$var wire 1 + ARVALID $end
+$var wire 32 4 AWADDR [31:0] $end
+$var wire 1 " AWREADY $end
+$var wire 1 - AWVALID $end
+$var wire 1 . BREADY $end
+$var wire 1 / RREADY $end
+$var wire 32 5 WDATA [31:0] $end
+$var wire 1 # WREADY $end
+$var wire 1 1 WVALID $end
+$var wire 4 6 irq_in [3:0] $end
+$var wire 1 7 wr_en $end
+$var wire 32 8 wdata [31:0] $end
+$var wire 32 9 rdata [31:0] $end
+$var wire 1 : rd_en $end
+$var wire 1 $ irq_out $end
+$var wire 32 ; addr [31:0] $end
+$var wire 1 % RVALID $end
+$var wire 32 < RDATA [31:0] $end
+$var wire 1 ' BVALID $end
+$scope module u_axi_if $end
+$var wire 1 ( ACLK $end
+$var wire 32 = ARADDR [31:0] $end
+$var wire 1 * ARESETn $end
+$var wire 1 ! ARREADY $end
+$var wire 1 + ARVALID $end
+$var wire 32 > AWADDR [31:0] $end
+$var wire 1 " AWREADY $end
+$var wire 1 - AWVALID $end
+$var wire 1 . BREADY $end
+$var wire 1 / RREADY $end
+$var wire 32 ? WDATA [31:0] $end
+$var wire 1 # WREADY $end
+$var wire 1 1 WVALID $end
+$var wire 1 : rd_en $end
+$var wire 32 @ wdata [31:0] $end
+$var wire 1 7 wr_en $end
+$var wire 32 A rdata [31:0] $end
+$var wire 32 B addr [31:0] $end
+$var parameter 32 C ADDR_WIDTH $end
+$var parameter 32 D DATA_WIDTH $end
+$var reg 1 ' BVALID $end
+$var reg 32 E RDATA [31:0] $end
+$var reg 1 % RVALID $end
+$upscope $end
+$scope module u_intc $end
+$var wire 32 F addr [31:0] $end
+$var wire 1 ( clk $end
+$var wire 4 G irq_in [3:0] $end
+$var wire 1 : rd_en $end
+$var wire 1 * resetn $end
+$var wire 32 H wdata [31:0] $end
+$var wire 1 7 wr_en $end
+$var wire 1 $ irq_out $end
+$var parameter 32 I INT_CLEAR_ADDR $end
+$var parameter 32 J INT_ENABLE_ADDR $end
+$var parameter 32 K INT_FORCE_ADDR $end
+$var parameter 32 L INT_STATUS_ADDR $end
+$var parameter 32 M NUM_IRQ $end
+$var reg 4 N int_enable [3:0] $end
+$var reg 4 O int_status [3:0] $end
+$var reg 32 P rdata [31:0] $end
+$upscope $end
+$upscope $end
+$scope task axi_read $end
+$var reg 32 Q addr [31:0] $end
+$upscope $end
+$scope task axi_write $end
+$var reg 32 R addr [31:0] $end
+$var reg 32 S data [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 M
+b0 L
+b1100 K
+b100 J
+b1000 I
+b100000 D
+b100000 C
+$end
+#0
+$dumpvars
+bx S
+bx R
+bx Q
+b0 P
+b0 O
+b0 N
+b0 H
+b0 G
+b0 F
+b0 E
+b0 B
+b0 A
+b0 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b0 ;
+0:
+b0 9
+b0 8
+07
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+01
+b0 0
+0/
+0.
+0-
+b0 ,
+0+
+0*
+b0 )
+0(
+0'
+b0 &
+0%
+0$
+1#
+1"
+1!
+$end
+#5
+1(
+#10
+0(
+#15
+1(
+#20
+0(
+b1111 S
+b100 R
+1*
+#25
+17
+b100 ;
+b100 B
+b100 F
+1.
+b1111 8
+b1111 @
+b1111 H
+b1111 0
+b1111 5
+b1111 ?
+b100 ,
+b100 4
+b100 >
+11
+1-
+1(
+#30
+0(
+#35
+07
+b0 ;
+b0 B
+b0 F
+1'
+b1111 N
+01
+0-
+1(
+#40
+0(
+#45
+b10 9
+b10 A
+b10 P
+1$
+b10 O
+0'
+0.
+b10 2
+b10 6
+b10 G
+1(
+#50
+0(
+#55
+1(
+#60
+0(
+#65
+1/
+1:
+1+
+1(
+b0 Q
+#70
+0(
+#75
+b10 &
+b10 <
+b10 E
+1%
+0:
+0+
+1(
+#80
+0(
+#85
+0%
+0/
+b10 S
+b1000 R
+1(
+#90
+0(
+#95
+b0 9
+b0 A
+b0 P
+17
+b1000 ;
+b1000 B
+b1000 F
+1.
+b10 8
+b10 @
+b10 H
+b10 0
+b10 5
+b10 ?
+b1000 ,
+b1000 4
+b1000 >
+11
+1-
+1(
+#100
+0(
+#105
+0$
+07
+b0 ;
+b0 B
+b0 F
+b0 O
+1'
+01
+0-
+1(
+#110
+0(
+#115
+b10 9
+b10 A
+b10 P
+1$
+0'
+b10 O
+0.
+b100 S
+b1100 R
+1(
+#120
+0(
+#125
+b0 9
+b0 A
+b0 P
+17
+b1100 ;
+b1100 B
+b1100 F
+1.
+b100 8
+b100 @
+b100 H
+b100 0
+b100 5
+b100 ?
+b1100 ,
+b1100 4
+b1100 >
+11
+1-
+1(
+#130
+0(
+#135
+b110 9
+b110 A
+b110 P
+07
+b0 ;
+b0 B
+b0 F
+1'
+b110 O
+01
+0-
+1(
+#140
+0(
+#145
+0'
+0.
+1(
+#150
+0(
+#155
+1(
+#160
+0(
+#165
+1(
+#170
+0(
+#175
+1(
+#180
+0(
+#185
+1(
+#190
+0(
+#195
+1(
